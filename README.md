@@ -1,34 +1,3 @@
-# Global GitHub Developer Activity Analytics
-
-A simple, clear analytics dashboard that looks at what people built on GitHub during one full day.
-
----
-
-## What is This Project About?
-
-### 1. What is GitHub?
-Imagine a giant worldwide playground where people from every country come together to build things with computers. Instead of building with blocks or sand, they build apps, games, and tools using code. This playground is called GitHub.
-
-### 2. What is an Event?
-Whenever someone plays on GitHub, they do an action. For example:
-- Saving new code is an action.
-- Asking a friend to check their work is an action.
-- Writing a helpful comment is an action.
-- Making a new project folder is an action.
-
-In computer science, we call every single action an **event**.
-
-### 3. Why Did We Need Big Data Tools?
-In just one single day (25 November 2026), people on GitHub did **120,534 actions**. 
-
-If you tried to count that many actions in a normal notebook, your hand would get tired! That is why we used special helper tools called:
-- **Hadoop (HDFS):** A giant digital warehouse with many rooms to hold all the raw files safely.
-- **Apache Spark:** A super-fast engine that sorts and cleans the messy files.
-- **Apache Hive:** A smart library system that groups and counts the numbers using simple questions called queries.
-- **Streamlit and Plotly:** A drawing program that turns the counted numbers into colorful charts and neat buttons that anyone can click on.
-
----
-
 ## Pictures of the Dashboard
 
 Our dashboard is split into separate pages so you can look at one idea at a time without feeling overwhelmed. Here is what each page looks like:
