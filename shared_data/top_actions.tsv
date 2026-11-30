@@ -1,0 +1,20 @@
+﻿PushEvent	Not Available	23889
+IssueCommentEvent	created	20012
+PullRequestEvent	opened	14416
+PullRequestEvent	merged	12462
+PullRequestReviewEvent	created	7721
+WatchEvent	started	6535
+IssuesEvent	labeled	5537
+PullRequestEvent	labeled	5446
+IssuesEvent	opened	3810
+ReleaseEvent	published	3679
+CreateEvent	Not Available	3143
+IssuesEvent	closed	2967
+PullRequestReviewCommentEvent	created	1957
+DeleteEvent	Not Available	1620
+ForkEvent	forked	1082
+PullRequestReviewEvent	updated	1054
+PullRequestEvent	unlabeled	857
+IssuesEvent	unlabeled	848
+IssuesEvent	assigned	790
+PullRequestEvent	closed	745

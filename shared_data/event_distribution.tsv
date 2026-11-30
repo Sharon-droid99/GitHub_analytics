@@ -1,0 +1,16 @@
+﻿PullRequestEvent	34772	28.85
+PushEvent	23889	19.82
+IssueCommentEvent	20012	16.6
+IssuesEvent	14087	11.69
+PullRequestReviewEvent	8940	7.42
+WatchEvent	6535	5.42
+ReleaseEvent	3679	3.05
+CreateEvent	3143	2.61
+PullRequestReviewCommentEvent	1957	1.62
+DeleteEvent	1620	1.34
+ForkEvent	1082	0.9
+MemberEvent	394	0.33
+CommitCommentEvent	186	0.15
+PublicEvent	110	0.09
+GollumEvent	94	0.08
+DiscussionEvent	34	0.03
